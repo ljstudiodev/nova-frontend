@@ -1,0 +1,7 @@
+export { default as ExamProgress } from './ExamProgress.vue'
+export { default as ExamTimer } from './ExamTimer.vue'
+export { default as QuestionDragDrop } from './QuestionDragDrop.vue'
+export { default as QuestionMultipleChoice } from './QuestionMultipleChoice.vue'
+export { default as QuestionMultipleSelect } from './QuestionMultipleSelect.vue'
+export { default as QuestionTrueFalse } from './QuestionTrueFalse.vue'
+export { default as QuestionEssay } from './QuestionEssay.vue'

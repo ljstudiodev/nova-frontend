@@ -1,0 +1,110 @@
+.video-js {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.video-js .vjs-big-play-button {
+  background-color: rgba(220, 38, 38, 0.9);
+  border-color: rgb(220, 38, 38);
+}
+
+.video-js .vjs-big-play-button:hover {
+  background-color: rgb(185, 28, 28);
+}
+
+.video-js .vjs-play-progress,
+.video-js .vjs-volume-level {
+  background-color: rgb(220, 38, 38);
+}
+
+.video-js .vjs-play-progress:before {
+  color: rgb(220, 38, 38);
+}
+
+.video-js .vjs-load-progress {
+  background: rgba(220, 38, 38, 0.3);
+}
+
+.video-js .vjs-control:hover {
+  color: rgb(220, 38, 38);
+}
+
+.video-js .vjs-loading-spinner {
+  border-color: rgb(220, 38, 38);
+}
+
+.video-js .vjs-menu li.vjs-selected {
+  background-color: rgb(220, 38, 38);
+}
+
+.video-js .vjs-menu li:hover {
+  background-color: rgba(220, 38, 38, 0.5);
+}
+
+.video-js .vjs-watermark {
+  position: absolute;
+  bottom: 4em;
+  right: 1em;
+  width: 80px;
+  height: auto;
+  opacity: 0.7;
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.video-js:hover .vjs-watermark {
+  opacity: 0.9;
+}
+
+.video-js.vjs-fullscreen .vjs-watermark {
+  bottom: 5em;
+  right: 2em;
+  width: 100px;
+}
+
+.video-js .vjs-watermark-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  max-width: 600px;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.video-js .vjs-next-lesson-overlay {
+  position: absolute;
+  bottom: 4.5em;
+  right: 1em;
+  z-index: 10;
+}
+
+.video-js.vjs-fullscreen .vjs-next-lesson-overlay {
+  bottom: 5.5em;
+  right: 2em;
+}
+
+.next-lesson-overlay-enter-active,
+.next-lesson-overlay-leave-active {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.next-lesson-overlay-enter-from,
+.next-lesson-overlay-leave-to {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+@media (max-width: 768px) {
+  .video-js .vjs-watermark {
+    width: 60px;
+    bottom: 3.5em;
+    right: 0.5em;
+  }
+
+  .video-js .vjs-watermark-center {
+    width: 70%;
+  }
+}
